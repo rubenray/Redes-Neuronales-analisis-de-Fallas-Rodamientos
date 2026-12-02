@@ -1,6 +1,20 @@
 # Redes-Neuronales-analisis-de-Fallas-Rodamientos
 Curso Redes Neuronales MAR 
 
+Para usar dataseth
+import os
+import zipfile
+
+URL_RELEASE = "https://github.com/rubenray/Redes-Neuronales-analisis-de-Fallas-Rodamientos/releases/download/version1/IMS_Set2_EmpaquesNova.zip"
+RUTA_ZIP = "/content/IMS_Set2_EmpaquesNova.zip"
+RUTA_DATASET = "/content/IMS_Set2_EmpaquesNova"
+
+if not os.path.exists(RUTA_ZIP):
+    !wget -q --show-progress -O {RUTA_ZIP} "{URL_RELEASE}"
+
+with zipfile.ZipFile(RUTA_ZIP, 'r') as zip_ref:
+    zip_ref.extractall(RUTA_DATASET)
+print("¡Dataset descargado y descomprimido exitosamente!")
 
 
 
