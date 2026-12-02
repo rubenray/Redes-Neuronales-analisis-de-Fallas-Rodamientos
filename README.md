@@ -2,6 +2,8 @@
 Curso Redes Neuronales MAR 
 
 Para usar dataseth
+
+
 import os
 import zipfile
 
